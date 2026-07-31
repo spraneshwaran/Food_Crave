@@ -1,0 +1,47 @@
+{
+  "name": "CartItem",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "title": "User Email"
+    },
+    "menu_item_id": {
+      "type": "string",
+      "title": "Menu Item ID"
+    },
+    "restaurant_id": {
+      "type": "string",
+      "title": "Restaurant ID"
+    },
+    "restaurant_name": {
+      "type": "string",
+      "title": "Restaurant Name"
+    },
+    "name": {
+      "type": "string",
+      "title": "Item Name"
+    },
+    "price": {
+      "type": "number",
+      "title": "Price"
+    },
+    "quantity": {
+      "type": "number",
+      "title": "Quantity",
+      "default": 1
+    },
+    "image_url": {
+      "type": "string",
+      "title": "Image URL"
+    }
+  },
+  "required": [
+    "user_email",
+    "menu_item_id",
+    "restaurant_id",
+    "name",
+    "price",
+    "quantity"
+  ]
+}
