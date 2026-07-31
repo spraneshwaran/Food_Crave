@@ -1,0 +1,101 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "title": "User Email"
+    },
+    "restaurant_id": {
+      "type": "string",
+      "title": "Restaurant ID"
+    },
+    "restaurant_name": {
+      "type": "string",
+      "title": "Restaurant Name"
+    },
+    "items": {
+      "type": "array",
+      "title": "Order Items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "menu_item_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "price": {
+            "type": "number"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "image_url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "subtotal": {
+      "type": "number",
+      "title": "Subtotal"
+    },
+    "delivery_fee": {
+      "type": "number",
+      "title": "Delivery Fee"
+    },
+    "tax": {
+      "type": "number",
+      "title": "Tax"
+    },
+    "total": {
+      "type": "number",
+      "title": "Total"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "Placed",
+        "Confirmed",
+        "Preparing",
+        "Out for Delivery",
+        "Delivered",
+        "Cancelled"
+      ],
+      "default": "Placed"
+    },
+    "delivery_address": {
+      "type": "string",
+      "title": "Delivery Address"
+    },
+    "payment_method": {
+      "type": "string",
+      "title": "Payment Method",
+      "enum": [
+        "Credit Card",
+        "Debit Card",
+        "Cash on Delivery",
+        "UPI",
+        "Wallet"
+      ]
+    },
+    "estimated_delivery": {
+      "type": "string",
+      "title": "Estimated Delivery"
+    },
+    "special_instructions": {
+      "type": "string",
+      "title": "Special Instructions"
+    }
+  },
+  "required": [
+    "user_email",
+    "restaurant_id",
+    "items",
+    "total",
+    "status"
+  ]
+}
