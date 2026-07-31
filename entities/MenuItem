@@ -1,0 +1,88 @@
+{
+  "name": "MenuItem",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Item Name"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "price": {
+      "type": "number",
+      "title": "Price"
+    },
+    "image_url": {
+      "type": "string",
+      "title": "Image URL"
+    },
+    "restaurant_id": {
+      "type": "string",
+      "title": "Restaurant ID"
+    },
+    "category": {
+      "type": "string",
+      "title": "Category",
+      "enum": [
+        "Appetizers",
+        "Main Course",
+        "Desserts",
+        "Beverages",
+        "Sides",
+        "Breakfast",
+        "Lunch Specials",
+        "Dinner Specials"
+      ]
+    },
+    "is_vegetarian": {
+      "type": "boolean",
+      "title": "Vegetarian",
+      "default": false
+    },
+    "is_vegan": {
+      "type": "boolean",
+      "title": "Vegan",
+      "default": false
+    },
+    "spice_level": {
+      "type": "string",
+      "title": "Spice Level",
+      "enum": [
+        "Mild",
+        "Medium",
+        "Hot",
+        "Extra Hot"
+      ]
+    },
+    "is_available": {
+      "type": "boolean",
+      "title": "Available",
+      "default": true
+    },
+    "calories": {
+      "type": "number",
+      "title": "Calories"
+    },
+    "meal_type": {
+      "type": "array",
+      "title": "Meal Type",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Breakfast",
+          "Lunch",
+          "Dinner",
+          "Snack"
+        ]
+      }
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "restaurant_id",
+    "category"
+  ]
+}
