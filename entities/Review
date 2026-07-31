@@ -1,0 +1,63 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "title": "User Email"
+    },
+    "user_name": {
+      "type": "string",
+      "title": "User Name"
+    },
+    "restaurant_id": {
+      "type": "string",
+      "title": "Restaurant ID"
+    },
+    "restaurant_name": {
+      "type": "string",
+      "title": "Restaurant Name"
+    },
+    "order_id": {
+      "type": "string",
+      "title": "Order ID"
+    },
+    "restaurant_rating": {
+      "type": "number",
+      "title": "Restaurant Rating",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "review_text": {
+      "type": "string",
+      "title": "Review Text"
+    },
+    "item_ratings": {
+      "type": "array",
+      "title": "Item Ratings",
+      "items": {
+        "type": "object",
+        "properties": {
+          "menu_item_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "rating": {
+            "type": "number"
+          },
+          "comment": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "user_email",
+    "restaurant_id",
+    "order_id",
+    "restaurant_rating"
+  ]
+}
