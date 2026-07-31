@@ -1,0 +1,88 @@
+{
+  "name": "Restaurant",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Restaurant Name"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "image_url": {
+      "type": "string",
+      "title": "Image URL"
+    },
+    "cuisine": {
+      "type": "string",
+      "title": "Cuisine",
+      "enum": [
+        "Indian",
+        "Chinese",
+        "Italian",
+        "Mexican",
+        "Japanese",
+        "Thai",
+        "American",
+        "Mediterranean",
+        "Korean",
+        "French"
+      ]
+    },
+    "rating": {
+      "type": "number",
+      "title": "Rating",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "delivery_time": {
+      "type": "string",
+      "title": "Delivery Time",
+      "enum": [
+        "15-20 min",
+        "20-30 min",
+        "30-40 min",
+        "40-50 min",
+        "50-60 min"
+      ]
+    },
+    "price_range": {
+      "type": "string",
+      "title": "Price Range",
+      "enum": [
+        "$",
+        "$$",
+        "$$$",
+        "$$$$"
+      ]
+    },
+    "address": {
+      "type": "string",
+      "title": "Address"
+    },
+    "is_open": {
+      "type": "boolean",
+      "title": "Is Open",
+      "default": true
+    },
+    "tags": {
+      "type": "array",
+      "title": "Tags",
+      "items": {
+        "type": "string"
+      }
+    },
+    "total_orders": {
+      "type": "number",
+      "title": "Total Orders",
+      "default": 0
+    }
+  },
+  "required": [
+    "name",
+    "cuisine",
+    "rating",
+    "price_range"
+  ]
+}
